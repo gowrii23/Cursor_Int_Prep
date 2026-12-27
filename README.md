@@ -9,6 +9,7 @@ Interview prep tracker for Principal-level engineering interviews — a Flutter 
 | [`interview_prep_tracker/`](interview_prep_tracker/) | Flutter app (source) |
 | [`releases/`](releases/) | Prebuilt APKs |
 | [`architect/`](architect/) | System design study diagrams (standalone HTML) |
+| [`ai_projects/`](ai_projects/) | AI project build and interview checklists ([Ask SEBI](ai_projects/ask-sebi-checklist.md)) |
 
 ## App: Prep Tracker
 
